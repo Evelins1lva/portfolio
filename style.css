@@ -1,0 +1,237 @@
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+margin:0;
+background:#000;
+color:#00ff88;
+font-family:Orbitron;
+overflow-x:hidden;
+
+}
+
+/* fundo partículas */
+
+#particles-js{
+
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+
+}
+
+/* espaçamento */
+
+section{
+
+padding:40px 20px;
+
+}
+
+/* header */
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+border-bottom:1px solid #00ff88;
+
+}
+
+/* menu */
+
+nav a{
+
+margin:10px;
+color:#00ff88;
+text-decoration:none;
+transition:0.3s;
+
+}
+
+nav a:hover{
+
+text-shadow:0 0 10px #00ff88;
+
+}
+
+/* HERO */
+
+.hero{
+
+margin-top:80px;
+text-align:center;
+position:relative;
+
+}
+
+.hero h1{
+
+font-size:50px;
+text-shadow:0 0 20px #00ff88;
+margin:0;
+
+}
+
+.hero p{
+
+margin-top:10px;
+
+}
+
+.hero span{
+
+color:#00ff88;
+
+}
+
+/* GIF ao lado sem empurrar o texto */
+
+.hero-gif{
+
+position:absolute;
+right:25%;
+top:10px;
+width:120px;
+filter:drop-shadow(0 0 10px #00ff88);
+
+}
+
+/* botão */
+
+.btn{
+
+padding:10px 25px;
+background:#00ff88;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:30px;
+display:inline-block;
+margin-top:15px;
+transition:0.3s;
+
+}
+
+.btn:hover{
+
+box-shadow:0 0 20px #00ff88;
+transform:scale(1.05);
+
+}
+
+/* ABOUT */
+
+.about{
+
+text-align:center;
+
+}
+
+.about h2{
+
+font-size:32px;
+margin-bottom:20px;
+
+}
+
+.about p{
+
+font-size:20px;
+line-height:1.7;
+max-width:750px;
+margin:auto;
+
+}
+
+/* SKILLS */
+
+.skills{
+
+text-align:center;
+
+}
+
+.skills-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+padding:20px;
+
+}
+
+/* cards */
+
+.card{
+
+background:#021b02;
+border:1px solid #00ff88;
+padding:15px;
+box-shadow:0 0 15px #00ff88;
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:scale(1.05);
+box-shadow:0 0 25px #00ff88;
+
+}
+
+/* PROJECTS */
+
+.projects{
+
+text-align:center;
+
+}
+
+.project-card{
+
+margin:15px auto;
+padding:15px;
+border:1px solid #00ff88;
+width:220px;
+background:#021b02;
+box-shadow:0 0 15px #00ff88;
+transition:0.3s;
+
+}
+
+.project-card:hover{
+
+transform:scale(1.05);
+box-shadow:0 0 25px #00ff88;
+
+}
+
+/* CONTACT */
+
+.contact{
+
+text-align:center;
+
+}
+
+.contact-links a{
+
+margin:10px;
+color:#00ff88;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+
+}
+
+.contact-links a:hover{
+
+text-shadow:0 0 10px #00ff88;
+
+}
